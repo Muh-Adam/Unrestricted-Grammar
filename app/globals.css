@@ -45,7 +45,7 @@ nav a:hover,nav a.on{opacity:1;border-color:var(--gold)}
 @keyframes rise{to{opacity:1;transform:none}}
 .btn{display:inline-block;background:var(--gold);color:var(--royal);text-decoration:none;border:0;border-radius:999px;padding:.8rem 1.5rem;cursor:pointer;font:600 1rem var(--sans);transition:transform .2s,background .2s}
 .btn:hover{transform:translateY(-2px);background:#E6DAC2}
-.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold);margin-left:.5rem}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 .btn.ghost:hover{background:rgba(212,196,168,.12)}
 
 /* DERIVATION PLAYER */
@@ -151,3 +151,7 @@ footer{background:#08121c;color:#aab6c4;padding:1.5rem 0;text-align:center;font-
   html{scroll-behavior:auto}
   .hero .in{opacity:1;transform:none}
 }
+
+.cta{display:flex;flex-wrap:wrap;gap:.6rem}
+.vframe{max-width:960px;aspect-ratio:16/9;margin-top:1.5rem;border-radius:20px;overflow:hidden;border:6px solid var(--royal);background:#000;box-shadow:0 24px 60px rgba(13,27,42,.3)}
+.vframe video{width:100%;height:100%;display:block}

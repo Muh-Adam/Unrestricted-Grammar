@@ -1,4 +1,5 @@
 import Nav from "../components/Nav";
+import WatchButton from "../components/WatchButton";
 import Hierarchy from "../components/Hierarchy";
 import LiveRule from "../components/LiveRule";
 import { DerivationProvider, DerivationPlayer, RuleList } from "../components/Derivation";
@@ -18,13 +19,26 @@ export default function Page() {
           <div>
             <h1 className="in">Unrestricted Grammar<span>Tata bahasa Tipe 0</span></h1>
             <p className="in">Jenis tata bahasa paling umum dalam Hierarki Chomsky. Bentuk aturan produksinya tidak dibatasi seperti pada tata bahasa reguler, bebas konteks, atau peka konteks.</p>
-            <p className="in"><a className="btn" href="#apa">Mulai belajar</a><a className="btn ghost" href="#contoh">Lihat contoh</a></p>
+            <p className="in cta"><WatchButton /><a className="btn ghost" href="#apa">Mulai belajar</a><a className="btn ghost" href="#contoh">Lihat contoh</a></p>
           </div>
           <DerivationPlayer />
         </div>
       </header>
 
       <main>
+        <section id="video" className="alt">
+          <div className="wrap">
+            <h2>Tonton videonya</h2>
+            <p>Video animasi bersama maskot Tata yang menjelaskan Unrestricted Grammar dengan narasi suara. Durasinya sekitar 9 menit 44 detik.</p>
+            <div className="vframe">
+              <video id="tata-video" controls preload="metadata" playsInline poster="/video/tata-poster.jpg">
+                <source src="/video/tata-grammar.mp4" type="video/mp4" />
+                Browser Anda tidak mendukung pemutaran video.
+              </video>
+            </div>
+          </div>
+        </section>
+
         <section id="apa">
           <div className="wrap def">
             <div>

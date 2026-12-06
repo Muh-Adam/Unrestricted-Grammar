@@ -16,4 +16,6 @@ npm run build && npm start   # versi produksi
 - `components/Derivation.jsx` — pemutar derivasi dan daftar aturan (state bersama)
 - `components/Hierarchy.jsx` — lingkaran dan tab hierarki Chomsky
 - `components/LiveRule.jsx` — demo penerapan aturan AB → a
+- `components/WatchButton.jsx` — tombol “Tonton video” di beranda (scroll ke video lalu memutarnya)
+- `public/video/` — `tata-grammar.mp4` dan poster `tata-poster.jpg`
 - `components/Nav.jsx` — navigasi dengan penanda bagian aktif

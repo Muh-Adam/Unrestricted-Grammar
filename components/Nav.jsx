@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 
-const LINKS = [["apa", "Pengertian"], ["beda", "Perbedaan"], ["kerja", "Cara kerja"], ["contoh", "Contoh"], ["mesin", "Mesin Turing"], ["ringkas", "Ringkasan"]];
+const LINKS = [["video", "Video"], ["apa", "Pengertian"], ["beda", "Perbedaan"], ["kerja", "Cara kerja"], ["contoh", "Contoh"], ["mesin", "Mesin Turing"], ["ringkas", "Ringkasan"]];
 
 export default function Nav() {
   const [active, setActive] = useState("");
